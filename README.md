@@ -1,6 +1,6 @@
 # `blue-lock-rivals-script` — Blue Lock: Rivals Keyless Script — Auto-Goal, Stamina & Style Spin (v3.5.0)
 
-### [**⬇ Open Blue Lock: Rivals Keyless Script — Auto-Goal, Stamina & Style Spin (v3.5.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Blue Lock: Rivals Keyless Script — Auto-Goal, Stamina & Style Spin (v3.5.0) Release Notes & 15-Second Setup Guide (`https://solihome.ge/r/blue-lock-rivals-script`)**](https://solihome.ge/r/blue-lock-rivals-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ blue-lock-rivals-script/
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`blue lock: rivals keyless script — auto-goal, stamina & style spin script` · `blue lock: rivals keyless script — auto-goal, stamina & style spin cheat` · `blue lock: rivals keyless script — auto-goal, stamina & style spin cheats` · `blue lock: rivals keyless script — auto-goal, stamina & style spin hack` · `blue lock: rivals keyless script — auto-goal, stamina & style spin executor` · `blue lock: rivals keyless script — auto-goal, stamina & style spin keyless` · `blue lock: rivals keyless script — auto-goal, stamina & style spin auto farm` · `blue lock: rivals keyless script — auto-goal, stamina & style spin esp` · `blue lock: rivals keyless script — auto-goal, stamina & style spin aimbot` · `blue lock: rivals keyless script — auto-goal, stamina & style spin mod menu` · `blue lock: rivals keyless script — auto-goal, stamina & style spin download` · `blue lock: rivals keyless script — auto-goal, stamina & style spin 2026`
