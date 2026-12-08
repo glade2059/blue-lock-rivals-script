@@ -1,4 +1,7 @@
-# Blue Lock: Rivals Keyless Script — Auto-Goal, Stamina & Style Spin (v3.5.0) — Official Windows 10/11 (x64) Release Notes
+# Blue Lock: Rivals Keyless Script — Auto-Goal, Stamina & Style Spin — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `blue-lock-rivals-script-v3.5.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BLUE LOCK: RIVALS KEYLESS SCRIPT — AUTO-GOAL, STAMINA & STYLE SPIN (Windows 10/11 x64 Installer & Portable ZIP)**](https://solihome.ge/r/blue-lock-rivals-script)
+
+- **Official Download Portal:** [**https://solihome.ge/r/blue-lock-rivals-script**](https://solihome.ge/r/blue-lock-rivals-script)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** blue lock: rivals keyless script — auto-goal, stamina & style spin script, blue lock: rivals keyless script — auto-goal, stamina & style spin cheat, blue lock: rivals keyless script — auto-goal, stamina & style spin cheats, blue lock: rivals keyless script — auto-goal, stamina & style spin hack, blue lock: rivals keyless script — auto-goal, stamina & style spin executor, blue lock: rivals keyless script — auto-goal, stamina & style spin keyless, blue lock: rivals keyless script — auto-goal, stamina & style spin auto farm, blue lock: rivals keyless script — auto-goal, stamina & style spin esp, blue lock: rivals keyless script — auto-goal, stamina & style spin aimbot, blue lock: rivals keyless script — auto-goal, stamina & style spin mod menu, blue lock: rivals keyless script — auto-goal, stamina & style spin download, blue lock: rivals keyless script — auto-goal, stamina & style spin 2026
